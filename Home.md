@@ -1,1 +1,1 @@
-![](sehirTweets/data/images/pageRank.png)Welcome to the sehirTweets wiki!
+![](https://github.com/skagankose/sehirTweets/blob/master/data/images/pageRank.png)Welcome to the sehirTweets wiki!
